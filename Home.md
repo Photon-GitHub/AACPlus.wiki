@@ -8,7 +8,7 @@ _WARNING: Violating these terms will have your access from this network revoked 
 
 To offer this plugin, it had to have extensive piracy and anti-abuse protocols implemented. Otherwise, it would not be authorized for distribution.
 
-Celebrimbor has exclusive ownership rights to this plugin and only grants rights to Lifetime members for their __personal use__. As a result, all ToS from the config service (<https://pastebin.com/CtBVWtKL>) apply to AAC-Hider.
+Celebrimbor has exclusive ownership rights to this plugin and only grants rights to Lifetime members for their __personal use__. As a result, all [all ToS for the Optimized Config service](https://pastebin.com/CtBVWtKL) apply to AAC-Hider.
 
 Additional Limits:
 **1.** Do not modify, copy or mirror this plugin in any way, even for personal use.
