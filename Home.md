@@ -15,4 +15,4 @@ Additional Limits:
 **2.** Do not distribute this plugin on any platform or to any other persons outside this Lifetime network.
 
 # Donate
-AACHider was developed by Photon (AACadditionPro Dev) but the exclusive ownership rights were bought by Celebrimbor to gift to his Lifetime customers. If you feel the need to show some love to Photon so he continues development and upkeep, please send it here: (<https://www.paypal.me/PhotonDE/>). If you want features or compatibility added, be prepared "incentivize" Photon.
+AACHider was developed by Photon (AACadditionPro Dev) but the exclusive ownership rights were bought by Celebrimbor to gift to his Lifetime customers. If you feel the need to show some love to Photon so he continues development and upkeep, please send it [here](https://www.paypal.me/PhotonDE/). If you want features or compatibility added, be prepared "incentivize" Photon.
