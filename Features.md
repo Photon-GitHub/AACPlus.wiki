@@ -8,3 +8,5 @@
 - Bypass for server staff by permission and/or name
 - Disable/hide the Fastbow check's chat warnings
 - Block/hide all other AAC commands
+
+*_For Bungee functionality, place on all servers_
