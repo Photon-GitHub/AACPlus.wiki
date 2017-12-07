@@ -1,5 +1,6 @@
 Config
-`### || AAC HIDER, BY PHOTON || ###
+```
+### || AAC HIDER, BY PHOTON || ###
 # Developer: https://www.spigotmc.org/members/photon.166336/
 # Report issues/errors to Celebrimbor's LifeTime Discord
 
@@ -39,4 +40,4 @@ exempt_verbose: true
 # Insert the names of the players that should be exempted.
 # Same format as "commands" section.
 exempt_players: {}
-`
+```
