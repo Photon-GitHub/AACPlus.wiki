@@ -1,3 +1,6 @@
+Characters needing to be escaped in `replacement` text:
+https://docs.oracle.com/javase/tutorial/java/data/characters.html
+
 Config
 ```
 ### || AAC HIDER, BY PHOTON || ###
