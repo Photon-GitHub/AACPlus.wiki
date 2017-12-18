@@ -7,6 +7,6 @@
 - Custom command(s) to run on executor (e.g. Staff notify, kick or ban)
 - Bypass for server staff by permission and/or name
 - Disable/hide the Fastbow check's chat warnings
-- Block/hide all other AAC commands
+- Block/hide all other AAC and AACadditionPro commands
 
 * _For Bungee functionality, place on all servers_
