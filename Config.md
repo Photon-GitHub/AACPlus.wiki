@@ -30,7 +30,7 @@ commands: "aacstaffnotify {player} just ran the an command associated with AAC i
 # Ex. /aac|admin|kick|ban|unban|staffnotify|reload|debug|message|chunkrestore|verbose
 block_aac_commands: false
 
-# || AACADDTIONPRO COMMANDS || #
+# || AACADDITIONPRO COMMANDS || #
 # Should the command and replacement run for the AACAdditionPro command?
 # Ex. /aacadditionpro
 block_aacadditionpro_commands: false
