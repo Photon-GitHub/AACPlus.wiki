@@ -17,7 +17,9 @@ No other server has these options unless they make it themselves, but they also 
 Celebrimbor has exclusive ownership rights to this plugin and only grants rights to Lifetime members for their **personal use**. As a result, [all ToS for the Optimized Config service](hhttps://drive.google.com/open?id=1A92scbdQ5OMpOBLimLFA3U7-D2etNysT) apply to AACPlus.
 
 Additional Limits:
+
 **1.** Do not modify, copy or mirror this plugin in any way, even for personal use.
+
 **2.** Do not distribute this plugin on any platform or to any other persons outside this Lifetime network.
 
 # Donate
