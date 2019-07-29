@@ -14,11 +14,11 @@ No other server has these options unless they make it themselves, but they also 
 - Customizable command(s) to run on abuser (e.g. Staff notify, kick, or ban)
 - Bypass for server staff (configurable)
 
-Celebrimbor has exclusive ownership rights to this plugin and only grants rights to Lifetime members for their **personal use**. As a result, [all ToS for the Optimized Config service](https://pastebin.com/CtBVWtKL) apply to AAC-Hider.
+Celebrimbor has exclusive ownership rights to this plugin and only grants rights to Lifetime members for their **personal use**. As a result, [all ToS for the Optimized Config service](hhttps://drive.google.com/open?id=1A92scbdQ5OMpOBLimLFA3U7-D2etNysT) apply to AACPlus.
 
 Additional Limits:
 **1.** Do not modify, copy or mirror this plugin in any way, even for personal use.
 **2.** Do not distribute this plugin on any platform or to any other persons outside this Lifetime network.
 
 # Donate
-AACHider was developed by Photon (AACadditionPro Dev) but the exclusive ownership rights were bought by Celebrimbor to gift to his Lifetime customers. If you feel the need to show some love to Photon so he continues development and upkeep, please send it [here](https://www.paypal.me/PhotonDE/). If you want features or compatibility added, be prepared "incentivize" Photon.
+AACPlus was developed by Photon (AACadditionPro Dev) but the exclusive ownership rights were bought by Celebrimbor to gift to his Lifetime customers. If you feel the need to show some love to Photon so he continues development and upkeep, please send it [here](https://www.paypal.me/PhotonDE/). If you want features or compatibility added, be prepared "incentivize" Photon.
