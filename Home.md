@@ -3,7 +3,7 @@ Hide every presence of AAC from your players! AAC forces the /aac command output
 
 Also, AACplus injects autobanning into AAC after it was removed from AAC in v4.0+!
 
-No other server has these options unless they make it themselves, but they also risk piracy issues because their solutions are not authorized by the AAC Developer like AAC-Hider!
+No other server has these options unless they make it themselves, but they also risk piracy issues because their solutions are not authorized by the AAC Developer like AACPlus!
 
 **Features**
 - Authorized add-on by AAC Dev and developed by the AAC team
