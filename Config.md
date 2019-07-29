@@ -8,7 +8,7 @@
 # The kick count is reset on server restart.
 ban_threshold: 10
 # The command to be used on banning
-ban_command: "ban {player} {reason}"
+ban_command: "ban {player} Illegal client modifications"
 # The command to be used on kicking
 kick_command: "kick {player} {reason}"
 
