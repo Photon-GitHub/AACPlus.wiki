@@ -13,5 +13,6 @@ No other server has these options unless they make it themselves, but they also 
 - Custom message to player (e.g. Fake "unknown command")
 - Custom command(s) to run on executor (e.g. Staff notify, kick or ban)
 - Bypass for server staff by permission and/or name
+- Autoban based on number of kicks (no longer available by default in AAC)
 
 * _For Bungee functionality, place on all servers_
