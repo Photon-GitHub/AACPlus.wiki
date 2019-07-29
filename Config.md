@@ -1,10 +1,19 @@
 ```
-### || AACHIDER, BY PHOTON || ###
+### || AACPLUS, BY PHOTON || ###
 # Developer: https://www.spigotmc.org/members/photon.166336/
 # Report issues/errors to Celebrimbor's LifeTime Discord
 
+# || AACPLUSKICK || #
+# After how many aacpluskicks should a player be banned?
+# The kick count is reset on server restart.
+ban_threshold: 10
+# The command to be used on banning
+ban_command: "ban {player} {reason}"
+# The command to be used on kicking
+kick_command: "kick {player} {reason}"
+
 # || REPLACEMENT TEXT || #
-# After running /aac, what should a player see instead of the AAC's output?
+# After running /aac, what should a player see instead of AAC's output?
 # Be sure to escape special characters according to the java String format with a backslash.
 # Color codes utilize the character § (not &)
 #
@@ -27,7 +36,7 @@ commands: "aacstaffnotify {player} just ran the an command associated with AAC i
 
 # || OTHER AAC COMMANDS || #
 # Should the command and replacement run for other AAC commands?
-# Ex. /aac|admin|kick|ban|unban|staffnotify|reload|debug|message|chunkrestore|verbose
+# Ex. /aac manage, /aac moderator, /aac notify, /aac status, /aac reload, /aac verbose
 block_aac_commands: false
 
 # || AACADDITIONPRO COMMANDS || #
@@ -35,15 +44,7 @@ block_aac_commands: false
 # Ex. /aacadditionpro
 block_aacadditionpro_commands: false
 
-# || FASTBOW NOTIFICATIONS || #
-# Do you want to block the forced messages of the Fastbow check?
-# (too_many_shots and allow_bow) in AAC's language.yml
-#
-# Recommendation: set the fastbow message to a cryptic one which is shorter than the default message.
-# (Improves performance and makes sure no false message will be blocked)
-block_fastbow: false
-
-# || AACHIDER EXEMPTIONS || #
+# || AACPLUS EXEMPTIONS || #
 # Should players with AAC.admin be exempt from ALL features above?
 # Beware: OPs are always bypassed
 exempt_admins: true
