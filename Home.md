@@ -1,12 +1,18 @@
-# AAC-Hider Add-on
-AAC forces the version key output of the '/aac' command and this has no traditional workaround (e.g. negating commands or permissions). This is simply an anti-piracy technique as AAC is among the top leaked plugins. The downside of this forced message is that hackers are able to run the command to see if they need to put their client into "AAC Bypass" mode before hacking. I wanted my clients to have more options...
+# AACPlus Add-On
+Hide every presence of AAC from your players! AAC forces the /aac command output in game (piracy reasons) with no traditional workaround (e.g. negating permissions), allowing hackers to run the /aac command to see if they need to put their client into "Bypass Mode". AACplus fixes this!
 
-This add-on plugin is an _exclusive_ offering to members of this network only! No other server has this unless they make it themselves, but they also risk piracy issues because their solutions are not authorized by the AAC Developer!
+Also, AACplus injects autobanning into AAC after it was removed from AAC in v4.0+!
 
-# Terms of Use
-_WARNING: Violating these terms will have your access from this network revoked with no refunds_
+No other server has these options unless they make it themselves, but they also risk piracy issues because their solutions are not authorized by the AAC Developer like AAC-Hider!
 
-To offer this plugin, it had to have extensive piracy and anti-abuse protocols implemented. Otherwise, it would not be authorized for distribution.
+**Features**
+- Authorized add-on by AAC Dev and developed by the AAC team
+- Run a ban command (configurable) on players that reach a configured number of kicks.
+- Blocks /aac command output and all other AAC commands (e.g. /aac admin)
+- Supports latest version of AAC v4.x
+- Custom message (e.g. Fake "Unknown command" output)
+- Customizable command(s) to run on abuser (e.g. Staff notify, kick, or ban)
+- Bypass for server staff (configurable)
 
 Celebrimbor has exclusive ownership rights to this plugin and only grants rights to Lifetime members for their **personal use**. As a result, [all ToS for the Optimized Config service](https://pastebin.com/CtBVWtKL) apply to AAC-Hider.
 
