@@ -1,4 +1,11 @@
 # AACPlus Features
+Hide every presence of AAC from your players! AAC forces the /aac command output in game (piracy reasons) with no traditional workaround (e.g. negating permissions), allowing hackers to run the /aac command to see if they need to put their client into "Bypass Mode". AACplus fixes this!
+
+Also, AACplus injects autobanning into AAC after it was removed from AAC in v4.0+!
+
+No other server has these options unless they make it themselves, but they also risk piracy issues because their solutions are not authorized by the AAC Developer like AACPlus!
+
+**Feature List:**
 - Authorized by AAC Dev and developed by the AAC team
 - Block/hide all output from the /aac command
 - Option to block/hide all AAC and AACadditionPro commands
