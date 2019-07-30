@@ -2,11 +2,17 @@
 1. Stop server
 
 2. Install the following jars:
+
 **Bold = Required**
+
 _Italic = Optional, but highly recommended_
+
 ** - [AAC](https://www.spigotmc.org/resources/aac-advanced-anti-cheat-hack-kill-aura-blocker.6442/) (Latest)**
- **- AACPlus (download from Optimized Discord #aac-plus)**
- **- [Conditional Commands](https://www.spigotmc.org/resources/conditionalcommands.14295/) (latest)**
+
+** - AACPlus (download from Optimized Discord #aac-plus)**
+
+** - [Conditional Commands](https://www.spigotmc.org/resources/conditionalcommands.14295/) (latest)**
+
 _ - [AACaddtitionPro](https://www.spigotmc.org/resources/aacadditionpro.33590/)_
 
 3. Start Server (generate files)
