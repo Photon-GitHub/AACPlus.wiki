@@ -7,13 +7,13 @@
 
 _Italic = Optional, but highly recommended_
 
-** - [AAC](https://www.spigotmc.org/resources/aac-advanced-anti-cheat-hack-kill-aura-blocker.6442/) (Latest)**
+ **- [AAC](https://www.spigotmc.org/resources/aac-advanced-anti-cheat-hack-kill-aura-blocker.6442/) (Latest)**
 
-** - AACPlus (download from Optimized Discord #aac-plus)**
+ **- AACPlus (download from Optimized Discord #aac-plus)**
 
-** - [Conditional Commands](https://www.spigotmc.org/resources/conditionalcommands.14295/) (latest)**
+ **- [Conditional Commands](https://www.spigotmc.org/resources/conditionalcommands.14295/) (latest)**
 
-_ - [AACaddtitionPro](https://www.spigotmc.org/resources/aacadditionpro.33590/)_
+ _- [AACaddtitionPro](https://www.spigotmc.org/resources/aacadditionpro.33590/)_
 
 3. Start Server (generate files)
 
