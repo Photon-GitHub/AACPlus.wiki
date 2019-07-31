@@ -14,7 +14,7 @@
 ### 3. Start Server (generate files)
 
 ### 4. Configure AACPlus config.yml to your desired values
- - See config [here](https://github.com/Photon-GitHub/AACPlus/wiki/Config)
+ - See config [here](https://github.com/Photon-GitHub/AACPlus/wiki/AACPlus-Config)
 
 ### 5. Get text copy of the desired config (i.e. Optimized, Ghost, etc.) to paste over your AAC config.yml
  - Repeat step for AACadditionPro if used
