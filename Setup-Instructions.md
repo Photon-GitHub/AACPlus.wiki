@@ -20,4 +20,4 @@
  - Repeat step for AACadditionPro if used
 
 ### 6. Restart Server
- - DO NOT use any live /reload command or plugin to reload AAC or any AAC-related content. IT WILL BREAK!
+ - DO NOT use any live /reload command or plugin (like Plugman) to reload AAC or any AAC-related content. IT WILL BREAK!
