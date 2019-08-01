@@ -19,7 +19,9 @@
 ### 5. Get text copy of the desired config (i.e. Optimized, Ghost, etc.) to paste over your AAC config.yml (save file)
  - Repeat step for AACadditionPro if used
 
-### 6. The default setups in the channel account for 1.8 server movements. If you have other versions/clients (i.e. 1.14), make sure you account for those versions in the `Move` check under the `simulate_versions` value. Also remove 1.8 if you do not have 1.8 clients.
+### 6. The setups in the channel ONLY account for 1.8 client movements. If you are only 1.8, then skip this step.
+ - If you have other clients/version, you MUST add them under the `simulate_versions` value in the Move check (AAC).
+ - Also remove 1.8 if you do not have 1.8 clients.
 
 ### 7. Restart Server
  - DO NOT use any live /reload command or plugin (like Plugman) to reload AAC or any AAC-related content. IT WILL BREAK!
