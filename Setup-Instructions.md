@@ -20,7 +20,7 @@
  - Repeat step for AACadditionPro if used
 
 ### 6. These setups only account for 1.8 clients by default. If you only have 1.8 clients, skip this step.
- - If you have other clients, you MUST add them under the `simulate_versions` value in the Move check (AAC).
+ - If you have other clients, you **must** add them to the `simulate_versions` value in the Move check (AAC).
  - Also remove 1.8 if you do not have 1.8 clients.
  - More instructions are in the Move check.
 
