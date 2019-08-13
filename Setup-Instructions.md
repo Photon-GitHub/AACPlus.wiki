@@ -13,8 +13,8 @@
 
 ### 3. Start Server (generate files)
 
-### 4. Configure AACPlus config.yml to your desired values
- - See config [here](https://github.com/Photon-GitHub/AACPlus/wiki/AACPlus-Config)
+### 4. Configure AACPlus [config.yml](https://github.com/Photon-GitHub/AACPlus/wiki/AACPlus-Config) to your desired values
+ - Note: AACplus is a complete replacement to AAC's bans.yml file. The default ban system in AAC will not function with the custom configuration setups.
 
 ### 5. Get text copy of the desired config (i.e. Optimized, Ghost, etc.) to paste over your AAC config.yml (save file)
  - Repeat step for AACadditionPro if used
