@@ -41,16 +41,6 @@ replacement: "Unknown command. Type \"/help\" for help."
 # commands: "{}"
 commands: "aac notify §8§l[§c§lAAC§8§l] §e{player} §fjust ran a command associated with AAC in {world}."
 
-# || OTHER AAC COMMANDS || #
-# Should the command and replacement run for other AAC commands?
-# Ex. /aac manage, /aac moderator, /aac notify, /aac status, /aac reload, /aac verbose
-block_aac_commands: false
-
-# || AACADDITIONPRO COMMANDS || #
-# Should the command and replacement run for the AACAdditionPro command?
-# Ex. /aacadditionpro
-block_aacadditionpro_commands: false
-
 # || AACPLUS EXEMPTIONS || #
 # Should players with AAC.admin be exempt from ALL features above?
 # Beware: OPs are always bypassed
