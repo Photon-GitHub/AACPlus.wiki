@@ -39,7 +39,7 @@ replacement: "Unknown command. Type \"/help\" for help."
 #
 # Running no commands is possible as well by using the following format:
 # commands: "{}"
-commands: "aac notify §8§l[§c§lAAC§8§l] §e{player} §fjust ran a command associated with AAC in {world}."
+commands: "<ADD YOUR STAFFCHAT COMMAND HERE> §8§l[§c§lAACPlus§8§l] §e{player} §fjust ran a command associated with AAC in {world}."
 
 # || AACPLUS EXEMPTIONS || #
 # Should players with AAC.admin be exempt from ALL features above?
@@ -48,9 +48,4 @@ exempt_admins: true
 
 # Should players with AAC.verbose be exempt from ALL features above?
 exempt_verbose: true
-
-# Should we exempt any other player(s) by name?
-# Insert the names of the players that should be exempted.
-# Same format as "commands" section.
-exempt_players: {}
 ```
