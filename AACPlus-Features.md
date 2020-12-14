@@ -9,7 +9,7 @@ No other server has these options unless they make it themselves, but they also 
 - Authorized by AAC Dev and developed by the AAC team
 - Block/hide all output from the /aac commands
 - Will block/hide all AACadditionPro commands if you use that plugin.
-- Supports latest AAC v4.x
+- Supports latest AAC5
 - Custom message to player (e.g. Fake "unknown command")
 - Custom command(s) to run on executor (e.g. Staff notify, kick or ban)
 - Bypass for server staff by permission and/or name
