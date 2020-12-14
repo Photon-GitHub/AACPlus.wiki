@@ -14,9 +14,9 @@
 ### 3. Start Server (generate files)
 
 ### 4. Configure AACPlus [config.yml](https://github.com/Photon-GitHub/AACPlus/wiki/AACPlus-Config) to your desired values
- - Note: AACplus is a complete replacement to AAC's bans.yml file. The default ban system in AAC will not function with the custom configuration setups.
+ - Note: You should use your server's kick command, by default it will use vanilla minecraft:kick
 
-### 5. Get text copy of the desired config (i.e. Optimized, Ghost, etc.) to paste over your AAC config.yml (save file)
+### 5. Get text copy of the desired config (i.e. Optimized, Ghost, etc.) to paste over your AAC5 config.yml (save file)
  - Repeat step for AACadditionPro if used
 
 ### 6. Restart Server
