@@ -22,7 +22,7 @@ kick_command: "minecraft:kick {player} {reason}"
 # || REPLACEMENT TEXT || #
 # After running /aac, what should a player see instead of AAC's output?
 # Be sure to escape special characters according to the java String format with a backslash.
-# Color codes utilize the character ยง (not &)
+# Color codes utilize the character § (not &)
 #
 # Multi-line output is NOT possible.
 # In order to have multi-line output code a little help-command on your own and execute the command via the commands
